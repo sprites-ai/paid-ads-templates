@@ -1,0 +1,8 @@
+Line,Channel,Campaign type,Objective,Audience,Period budget,% of total,Daily average,Flighting,Primary KPI,KPI target,Guardrail metric,Guardrail threshold,Bid strategy,Creative (count and formats),Test hypothesis,Move money if (metric / threshold / window),Measurement (conversion action and source of truth)
+Google Search brand + non-brand,Google Ads,Search,Trial sign-ups,Exact + phrase / 3 metros,33000,37%,367,Weighted: heavier in Jan,Cost per trial,32,Lead-to-trial rate,> 40%,Target CPA 32,3 RSAs per ad group,Landing page B vs A,Lost IS (budget) > 20%,Trial start / CRM-matched
+Performance Max,Google Ads,Performance Max,Trial sign-ups,Signals: site visitors + member list,9000,10%,100,Even,Cost per trial,40,Lead-to-trial rate,> 40%,Maximize conversions with target,Asset group x 1,Asset group A vs B,CPA > 50 for 2 weeks,Trial start / CRM-matched
+Meta prospecting,Meta Ads,Sales or leads,Trial sign-ups,Broad 25-54 / 3 metros,30000,33%,333,Even,Cost per trial,45,Lead-to-trial rate,> 40%,Lowest cost with target,6 ads / 3 angles,Hook A vs B,CPA > 55 for 7 days,Trial start / CRM-matched
+Meta retargeting,Meta Ads,Sales or leads,Trial sign-ups,Site visitors 30 days,9000,10%,100,Even,Cost per trial,30,Frequency,< 6 in 7 days,Lowest cost with target,3-4 ads,Offer A vs B,Frequency > 6 in 7 days,Trial start / CRM-matched
+Test budget,Any,,Trial sign-ups,,9000,10%,100,Weighted: by test,Cost per trial,n/a,,,,,One hypothesis per test,Test beats control,Trial start / CRM-matched
+LinkedIn / TikTok / Reddit (optional),,,,,,,,,,,,,,,,,
+TOTAL,,,,,90000,100%,1000,,Blended cost per trial,45,,,,,,,
