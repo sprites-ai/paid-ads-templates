@@ -1,6 +1,7 @@
 # Ad Campaign Planner: Paid Media Plan Template
 
 By Sprites (sprites.ai), the AI ads agent
+
 Interactive version: [sprites.ai/media-buyer/media-plan-template](https://www.sprites.ai/media-buyer/media-plan-template)
 
 A media plan answers five things per channel: who you are buying, how much you spend and when, what result you expect at what cost, what you test, and what makes you move money. Build it from the client's own cost per result, not industry averages. This is the one-page version a client signs and a buyer can run from.

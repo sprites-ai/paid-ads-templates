@@ -1,6 +1,7 @@
 # Ad Creative Brief Template (One Page, 7 Parts)
 
 By Sprites (sprites.ai), the AI ads agent
+
 Interactive version: [sprites.ai/guides/ad-creative-brief](https://www.sprites.ai/guides/ad-creative-brief)
 
 A creative brief is one page: goal, audience, single message, proof, offer, formats and constraints. Add a deadline and an approver and you have everything a creator needs to start. Longer than two pages and people stop reading it.

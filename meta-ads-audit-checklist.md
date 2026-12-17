@@ -1,6 +1,7 @@
 # Meta Ads Audit Checklist (2026)
 
 By Sprites (sprites.ai), the AI ads agent
+
 Interactive version: [sprites.ai/ppc-audit/meta-ads](https://www.sprites.ai/ppc-audit/meta-ads)
 
 A Meta ads audit runs in one order: measurement, then structure and budgets, then Advantage+ settings, audiences and placements, then creative. Each layer decides whether you can trust the next. A CPA built on double-counted purchases is fiction, and a creative test inside an ad set that never leaves learning proves nothing.

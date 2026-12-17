@@ -1,6 +1,7 @@
 # Ad Copy Prompt Library: 28 Copy-Paste Prompts for Meta, Google, LinkedIn and TikTok
 
 By Sprites (sprites.ai), the AI ads agent
+
 Interactive version: [sprites.ai/tools/ai-ad-copy-generator](https://www.sprites.ai/tools/ai-ad-copy-generator) and [sprites.ai/templates](https://www.sprites.ai/templates)
 
 Copy a prompt, replace every [bracketed] variable, paste it into any AI assistant. Each prompt asks for output inside the platform's character limits and for one thing per variation, so you can test cleanly.

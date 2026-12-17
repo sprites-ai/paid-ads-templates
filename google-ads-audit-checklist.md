@@ -1,6 +1,7 @@
 # Google Ads Audit Checklist: 5 Steps, in Order
 
 By Sprites (sprites.ai), the AI ads agent
+
 Interactive version: [sprites.ai/guides/google-ads-audit](https://www.sprites.ai/guides/google-ads-audit)
 
 Audit conversions before you audit keywords. If the account cannot see a sale, every other opinion about bids and ads is a guess. The order is: conversions, search terms, structure, ads and landing pages, then the bid strategy.
